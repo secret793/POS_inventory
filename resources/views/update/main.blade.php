@@ -18,7 +18,7 @@
     <div class="container-progress container">
         <div class="row text-center section-setup">
             <div class="col-12">
-                <h1>Stocky Update</h1>
+                <h1>sikapa Update</h1>
             </div>
         </div>
         @yield('content')
